@@ -16,7 +16,7 @@ The mini kilt offers unparalleled versatility, allowing women to create a wide r
 ## Leather Pleated Mini Kilt
 The Leather Pleated Mini Kilt is a bold and edgy fashion piece that adds a touch of attitude to your wardrobe. Crafted from high-quality leather, this skirt features precise pleats that create a flirty and feminine silhouette. Its mini length showcases your legs while exuding confidence and style. The leather material adds a luxurious and rebellious touch, making it a versatile option for both casual and dressier occasions. Whether paired with a cozy sweater or a chic blouse, this **[Mini Kilt](https://scottishkiltshop.com/products/wrap-around-leather-mini-girl-kilt)** is sure to make a statement wherever you go.
 
-![mini kilt](https://cdn.shopify.com/s/files/1/0580/7302/2627/products/wrap-around-leather-pleated-mini-skirt-scottishkiltshopcom-381210_490x.progressive.jpg?v=1628698344)
+[![mini kilt](https://cdn.shopify.com/s/files/1/0580/7302/2627/products/wrap-around-leather-pleated-mini-skirt-scottishkiltshopcom-381210_490x.progressive.jpg?v=1628698344)](https://scottishkiltshop.com/products/wrap-around-leather-mini-girl-kilt)
 
 ## Let's explore some of the different ways you can incorporate a mini kilt into your wardrobe:
 a) **Casual Chic:** Pairing a mini kilt with a casual blouse or a graphic tee instantly elevates your everyday look. Complete the ensemble with ankle boots or sneakers for a trendy and effortless vibe. This relaxed combination is perfect for running errands, meeting friends, or enjoying a leisurely stroll.
@@ -26,13 +26,7 @@ b) **Sophisticated Glam:** For a more formal occasion, such as a dinner party or
 c) **Festival Ready:** Mini kilts are also a popular choice for music festivals and outdoor events. Embrace your bohemian side by pairing a flowy top with a mini kilt, and accessorize with a wide-brimmed hat and some statement jewelry. This combination strikes the perfect balance between comfort and style.
 Scottish Kilt Shop recognizes the diverse needs of modern women, and their collection of mini kilts reflects this understanding. With various fabric choices, patterns, and colors, they ensure that every woman can find a mini kilt that resonates with her personal style.
 
-## The Exquisite Kilt Pouch: A Perfect Blend of Functionality and Elegance 
-To complement your woman kilt and enhance its practicality, a **[kilt pouch](https://scottishkiltshop.com/products/sporran-for-sale)** is an essential accessory. The kilt pouch offers a stylish solution for carrying your essentials while maintaining the authenticity and charm of the kilt.
 
-![Kilt Pouch](https://cdn.shopify.com/s/files/1/0580/7302/2627/products/boys-celtic-embossed-leather-kilt-sporran-thistle-on-flap-scottishkiltshopcom-240451_490x.progressive.jpg?v=1628312458)
-
-Traditionally, the kilt pouch was primarily used by men to hold their belongings. However, with the rise in popularity of woman kilts, kilt pouches have evolved to cater to the needs of women as well. Scottish Kilt Shop offers a range of exquisite kilt pouches specifically designed to complement woman kilts.
-These kilt pouches are crafted with meticulous attention to detail, using premium materials such as leather or tartan fabric. They feature intricate designs and fastenings that not only secure your belongings but also add a touch of elegance to your ensemble. The kilt pouches come in various sizes, ensuring that you can carry everything you need without compromising on style.
 
 # Conclusion
 The woman kilt has revolutionized the fashion scene by providing women with an opportunity to embrace the iconic Scottish garment while showcasing their individual style. The mini kilt, with its versatility and playful charm, allows women to create a wide range of looks suitable for different occasions. And the kilt pouch serves as a functional and elegant accessory, enhancing the practicality of the woman kilt.
