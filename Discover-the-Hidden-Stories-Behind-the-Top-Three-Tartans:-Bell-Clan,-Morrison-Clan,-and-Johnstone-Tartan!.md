@@ -3,7 +3,7 @@ Tartans have long been associated with Scottish culture, serving as a symbol of 
 
 ## Bell Clan Tartan: Unraveling Its History and Symbolism
 
-The Bell Clan Tartan is a remarkable tapestry of colors that reflects the legacy of the Bell Clan. Its dominant color is sky blue, which represents the vast Scottish skies that have witnessed the clan's history unfold. The tartan also features bold lines in black, red, yellow, and green, each carrying its own symbolism.
+The [_**Bell Clan Tartan**_](https://scottishkiltshop.com/products/bell-tartan) is a remarkable tapestry of colors that reflects the legacy of the Bell Clan. Its dominant color is sky blue, which represents the vast Scottish skies that have witnessed the clan's history unfold. The tartan also features bold lines in black, red, yellow, and green, each carrying its own symbolism.
 The black lines in the Bell Clan Tartan represent the strength and resilience of the clan throughout generations. Red symbolizes courage and bravery, a testament to the Bell Clan's valor in the face of adversity. The yellow lines embody the wealth and prosperity that the clan has amassed over time. Lastly, the green lines signify the clan's deep connection with the lush Scottish landscapes.
 
 [![bell clan tartan](https://scottishkiltshop.com/cdn/shop/products/BellTartan_490x.progressive.jpg?v=1646710776)](https://scottishkiltshop.com/products/bell-tartan)
@@ -17,7 +17,7 @@ The Morrison Clan Tartan tells a captivating story of a proud Scottish lineage. 
 [![Morrison Clan tartan](https://scottishkiltshop.com/cdn/shop/products/MorrisonTartan_490x.progressive.jpg?v=1646718213)](https://scottishkiltshop.com/products/morrison-tartan)
 
 Blue represents loyalty, an essential quality revered by the Morrison Clan throughout history. Light blue signifies clarity of purpose and the pursuit of knowledge. Black symbolizes the strength and solidarity of the clan, while red embodies courage and determination. Finally, light green represents the natural landscapes and fertile lands that have sustained the Morrison Clan for generations.
-The Morrison Clan Tartan serves as a symbol of familial pride and connection. By wearing this tartan, individuals can honor their heritage and carry on the traditions of their ancestors. Whether worn during special occasions or incorporated into everyday attire, the Morrison Clan Tartan serves as a vibrant reminder of the clan's enduring legacy.
+The [_**Morrison Clan Tartan**_](https://scottishkiltshop.com/products/morrison-tartan) serves as a symbol of familial pride and connection. By wearing this tartan, individuals can honor their heritage and carry on the traditions of their ancestors. Whether worn during special occasions or incorporated into everyday attire, the Morrison Clan Tartan serves as a vibrant reminder of the clan's enduring legacy.
 
 ## Johnstone Tartan: The Fascinating Blend of Colors and Patterns
 
@@ -28,7 +28,7 @@ The light blue hue in the Johnstone Tartan represents tranquility and serenity, 
 
 The yellow lines, delicately positioned beneath the black lines, add a touch of vibrancy to the tartan. They represent the warmth of the Johnstone clan's spirit, their unwavering determination, and the bright future they envision. The black lines, on the other hand, signify strength and resilience, traits that have carried the clan through challenging times.
 
-The Johnstone Tartan, with its unique blend of colors and patterns, serves as an emblem of the clan's identity and heritage. It is proudly worn by individuals seeking to honor their Johnstone lineage and preserve the stories of their ancestors. Whether showcased in kilts, scarves, or other traditional garments, the Johnstone Tartan stands as a testament to the clan's enduring legacy.
+The Johnstone Tartan, with its unique blend of colors and patterns, serves as an emblem of the clan's identity and heritage. It is proudly worn by individuals seeking to honor their Johnstone lineage and preserve the stories of their ancestors. Whether showcased in kilts, scarves, or other traditional garments, the [_**Johnstone Tartan**_](https://scottishkiltshop.com/products/johnston-tartan) stands as a testament to the clan's enduring legacy.
 
 
 ## Frequently Asked Questions (FAQs)
