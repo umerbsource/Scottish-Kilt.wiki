@@ -16,7 +16,7 @@ The mini kilt offers unparalleled versatility, allowing women to create a wide r
 ## Leather Pleated Mini Kilt
 The Leather Pleated Mini Kilt is a bold and edgy fashion piece that adds a touch of attitude to your wardrobe. Crafted from high-quality leather, this skirt features precise pleats that create a flirty and feminine silhouette. Its mini length showcases your legs while exuding confidence and style. The leather material adds a luxurious and rebellious touch, making it a versatile option for both casual and dressier occasions. Whether paired with a cozy sweater or a chic blouse, this **[Mini Kilt](https://scottishkiltshop.com/products/high-waisted-tartan-mini-skirt)** is sure to make a statement wherever you go.
 
-[![mini kilt](https://cdn.shopify.com/s/files/1/0580/7302/2627/products/wrap-around-leather-pleated-mini-skirt-scottishkiltshopcom-381210_490x.progressive.jpg?v=1628698344)](https://scottishkiltshop.com/collections/tartan-mini-skirts)
+[![mini kilt](https://scottishkiltshop.com/cdn/shop/products/high-waisted-tartan-mini-skirt-scottishkiltshopcom-438558_490x.progressive.jpg?v=1628676018)](https://scottishkiltshop.com/collections/tartan-mini-skirts)
 
 ## Let's explore some of the different ways you can incorporate a mini kilt into your wardrobe:
 a) **Casual Chic:** Pairing a mini kilt with a casual blouse or a graphic tee instantly elevates your everyday look. Complete the ensemble with ankle boots or sneakers for a trendy and effortless vibe. This relaxed combination is perfect for running errands, meeting friends, or enjoying a leisurely stroll.
